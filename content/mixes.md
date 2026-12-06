@@ -49,6 +49,12 @@ permalink: /mixes
 
 - [_00.0025_05_](https://open.spotify.com/playlist/3tN5R0gHf2hsKr5yiCwkMX?si=3c0a4f8c4e0b4eac)
 
+- [_00.0025_25_](https://open.spotify.com/playlist/1QOkePBqywgRJMauEDPenR?si=3a253193f5a24ed5)
+
+- [_01.0025_2017-2026_](https://open.spotify.com/playlist/0hKUD9yvCfjgKUYy15Qi1Z?si=431700c5cbdf4eb7)
+
+- [_10.0025_2026_](https://open.spotify.com/playlist/4pD01OXU2eldUWVeXSP6lS?si=27e4181de5a44eb2)
+
 - [_09.0025_2025_](https://open.spotify.com/playlist/71Jsp4HyjG7K377LRISJB7?si=50dd674c9e444719)
 
 - [_08.0025_2024_](https://open.spotify.com/playlist/4Kn8EB7Rb0PQdG7v0D8MR5?si=d2982735cd82459b)
