@@ -49,28 +49,28 @@ permalink: /mixes
 
 #### My Top Twenty-Five Tracks
 
-- [_00.0025_05_](https://open.spotify.com/playlist/3tN5R0gHf2hsKr5yiCwkMX?si=3c0a4f8c4e0b4eac)
+- [00.0025_05](https://open.spotify.com/playlist/3tN5R0gHf2hsKr5yiCwkMX?si=3c0a4f8c4e0b4eac)
 
-- [_00.0025_25_](https://open.spotify.com/playlist/1QOkePBqywgRJMauEDPenR?si=3a253193f5a24ed5)
+- [00.0025_25](https://open.spotify.com/playlist/1QOkePBqywgRJMauEDPenR?si=3a253193f5a24ed5)
 
-- [_01.0025_2017-2026_](https://open.spotify.com/playlist/0hKUD9yvCfjgKUYy15Qi1Z?si=431700c5cbdf4eb7)
+- [01.0025_2017-2026](https://open.spotify.com/playlist/0hKUD9yvCfjgKUYy15Qi1Z?si=431700c5cbdf4eb7)
 
-- [_10.0025_2026_](https://open.spotify.com/playlist/4pD01OXU2eldUWVeXSP6lS?si=27e4181de5a44eb2)
+- [10.0025_2026](https://open.spotify.com/playlist/4pD01OXU2eldUWVeXSP6lS?si=27e4181de5a44eb2)
 
-- [_09.0025_2025_](https://open.spotify.com/playlist/71Jsp4HyjG7K377LRISJB7?si=50dd674c9e444719)
+- [09.0025_2025](https://open.spotify.com/playlist/71Jsp4HyjG7K377LRISJB7?si=50dd674c9e444719)
 
-- [_08.0025_2024_](https://open.spotify.com/playlist/4Kn8EB7Rb0PQdG7v0D8MR5?si=d2982735cd82459b)
+- [08.0025_2024](https://open.spotify.com/playlist/4Kn8EB7Rb0PQdG7v0D8MR5?si=d2982735cd82459b)
 
-- [_07.0025_2023_](https://open.spotify.com/playlist/34DjTd5GHOVy1Yo6aEbuHy?si=5d9d9d006dc9449f)
+- [07.0025_2023](https://open.spotify.com/playlist/34DjTd5GHOVy1Yo6aEbuHy?si=5d9d9d006dc9449f)
 
-- [_06.0025_2022_](https://open.spotify.com/playlist/3TZooCIwFfuTahSD91BhYs?si=943bd1953d524d03)
+- [06.0025_2022](https://open.spotify.com/playlist/3TZooCIwFfuTahSD91BhYs?si=943bd1953d524d03)
 
-- [_05.0025_2021_](https://open.spotify.com/playlist/0nMSOh5lGXqii6XWfPCF8Q?si=fb224f9606574ce3)
+- [05.0025_2021](https://open.spotify.com/playlist/0nMSOh5lGXqii6XWfPCF8Q?si=fb224f9606574ce3)
 
-- [_04.0025_2020_](https://open.spotify.com/playlist/7JX8juHaJHEeMxg9fuQT0J?si=6502da79b86b43ae)
+- [04.0025_2020](https://open.spotify.com/playlist/7JX8juHaJHEeMxg9fuQT0J?si=6502da79b86b43ae)
 
-- [_03.0025_2019_](https://open.spotify.com/playlist/0RXcNXBp3KFNt9gjKIWZAR?si=949e235ffbad4f01)
+- [03.0025_2019](https://open.spotify.com/playlist/0RXcNXBp3KFNt9gjKIWZAR?si=949e235ffbad4f01)
 
-- [_02.0025_2018_](https://open.spotify.com/playlist/5oOLmD3CsvR4XZFudO53SA?si=7dbd337809974285)
+- [02.0025_2018](https://open.spotify.com/playlist/5oOLmD3CsvR4XZFudO53SA?si=7dbd337809974285)
 
-- [_01.0025_2017_](https://open.spotify.com/playlist/18VHKcDWkoilEHuB9tYZ7z?si=3ee6fd7e82794f37)
+- [01.0025_2017](https://open.spotify.com/playlist/18VHKcDWkoilEHuB9tYZ7z?si=3ee6fd7e82794f37)
