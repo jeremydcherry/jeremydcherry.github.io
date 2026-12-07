@@ -17,7 +17,7 @@ permalink: /mixes
 
 - [_Excelsior_](https://open.spotify.com/playlist/4SZwfbm4VnisKPQyDJYaja?si=96f2c0abb5c04337), Building
 
-- [_within infinity__](https://open.spotify.com/playlist/6Db0NVkKVpzMyM3gtXDVD9?si=1a58efc6d5484662), Indie Rock
+- [_within infinity_](https://open.spotify.com/playlist/6Db0NVkKVpzMyM3gtXDVD9?si=1a58efc6d5484662), Indie Rock
 
 - [_LONG LIVE POP._](https://open.spotify.com/playlist/3HgeNh5sMEenZeJnztxlqG?si=1eb1030661964c8f), Indie Pop
 
