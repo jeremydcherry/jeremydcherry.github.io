@@ -21,6 +21,8 @@ The only thing I love more than lists of _design_ links are lists of _music_ lin
 
 - [My Top Twenty-Five Records](/25)
 
+- [My Top Twenty-Five Records](/100)
+
 - [My Top Five](/top-five)
 
 - [My Mixes](/mixes)
