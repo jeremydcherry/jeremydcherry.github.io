@@ -49,11 +49,11 @@ permalink: /mixes
 
 #### My Top Twenty-Five Tracks
 
+- [01.0025_2017-2026](https://open.spotify.com/playlist/0hKUD9yvCfjgKUYy15Qi1Z?si=431700c5cbdf4eb7)
+
 - [00.0025_05](https://open.spotify.com/playlist/3tN5R0gHf2hsKr5yiCwkMX?si=3c0a4f8c4e0b4eac)
 
 - [00.0025_25](https://open.spotify.com/playlist/1QOkePBqywgRJMauEDPenR?si=3a253193f5a24ed5)
-
-- [01.0025_2017-2026](https://open.spotify.com/playlist/0hKUD9yvCfjgKUYy15Qi1Z?si=431700c5cbdf4eb7)
 
 - [10.0025_2026](https://open.spotify.com/playlist/4pD01OXU2eldUWVeXSP6lS?si=27e4181de5a44eb2)
 
